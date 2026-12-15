@@ -2,8 +2,8 @@
 
 ## Студент
 
-ФИО: _укажите ФИО_
-Группа: _укажите группу_
+ФИО: Макиев Марат Роинович
+Группа: ЭФБО-16-25
 
 ## Контрольная работа №2
 
@@ -38,11 +38,6 @@ Bootstrap 5.3.8.
 
 Для сравнения: при CDN-подключении указывается ссылка вида `https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css`; локальное подключение не зависит от интернета и CDN.
 
-## Ссылка на опубликованный проект
-
-GitHub Pages: https://USERNAME.github.io/kr2-bootstrap-shop/
-
-> Замените `USERNAME` на свой логин GitHub (Settings → Pages → Deploy from a branch → `main` → `/ (root)`).
 
 ## Структура проекта
 
