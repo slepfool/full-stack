@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Заявка — ЭлектроМир</title>
+  <meta name="description" content="Оформите заявку на покупку электроники в магазине ЭлектроМир.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Электро<span>Мир</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="order.html" aria-current="page">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Заявка</li>
+      </ol>
+    </nav>
+
+    <div class="container">
+      <h1 class="page-title">Оформление заявки</h1>
+      <p class="page-lead">Заполните форму — менеджер свяжется с вами в течение часа. Поля со звёздочкой обязательны.</p>
+      <div class="order-layout">
+        <section aria-labelledby="form-title">
+          <h2 id="form-title" class="page-section__title" style="text-align:left;font-size:1.3rem">Данные для связи</h2>
+      <form class="order-form" action="#" method="post">
+        <div class="order-form__field">
+          <label class="order-form__label" for="name">Имя <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="text" id="name" name="name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="email">E-mail <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="phone">Телефон <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" aria-describedby="phone-hint" required>
+          <small class="order-form__hint" id="phone-hint">Формат: +7 (900) 000-00-00</small>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="product">Товар <span class="order-form__required" aria-hidden="true">*</span></label>
+          <select class="order-form__input" id="product" name="product" required>
+            <option value="">— Выберите товар —</option>
+            <option value="laptop" selected>Ноутбук Nexus Pro 15</option>
+            <option value="phone">Смартфон Aura X12</option>
+            <option value="headphones">Наушники SoundMax ANC</option>
+            <option value="watch">Смарт-часы Pulse Watch 5</option>
+            <option value="tablet">Планшет Tab Air 11</option>
+            <option value="tv">Телевизор VisionOLED 55</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="comment">Комментарий</label>
+          <textarea class="order-form__input order-form__textarea" id="comment" name="comment" rows="4"></textarea>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="agree" name="agree" required>
+          <label class="order-form__label" for="agree">Согласен на обработку персональных данных <span class="order-form__required" aria-hidden="true">*</span></label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Отправить заявку</button>
+          <button class="button button--outline" type="reset">Очистить</button>
+        </div>
+      </form>
+        </section>
+        <aside class="order-aside" aria-labelledby="aside-title">
+          <h2 class="order-aside__title" id="aside-title">Что будет дальше?</h2>
+          <ol class="order-aside__list">
+            <li>Мы получим вашу заявку.</li>
+            <li>Менеджер уточнит детали и наличие.</li>
+            <li>Согласуем доставку и оплату.</li>
+          </ol>
+          <p class="notice" style="margin-top:16px;margin-bottom:0">В этом проекте форма статическая: данные никуда не отправляются.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <section>
+          <h2 class="site-footer__title">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №1).</p>
+        </section>
+        <nav aria-label="Разделы сайта">
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+            <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="site-footer__title">Связь</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a class="site-footer__link" href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </section>
+      </div>
+      <p class="site-footer__copy">© 2026 ЭлектроМир. Учебный проект, цены и товары вымышлены.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑ Наверх</a>
+
+  <dialog class="modal" id="quick-order-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">Заказать обратный звонок</h2>
+      <form class="order-form" action="#" method="dialog">
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-name">Имя <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="text" id="modal-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-phone">Телефон <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="modal-agree" name="agree" required>
+          <label class="order-form__label" for="modal-agree">Согласен на обработку персональных данных</label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Перезвоните мне</button>
+          <button class="button button--outline" type="button" data-modal-close>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

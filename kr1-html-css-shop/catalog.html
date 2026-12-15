@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — ЭлектроМир</title>
+  <meta name="description" content="Каталог электроники ЭлектроМир: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Электро<span>Мир</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Каталог</li>
+      </ol>
+    </nav>
+
+    <div class="container">
+      <h1 class="page-title">Каталог электроники</h1>
+      <p class="page-lead">Выберите категорию и подходящие параметры. Фильтры в этой версии статичные — работать они начнут в КР №4.</p>
+
+      <div class="catalog-layout">
+        <aside class="filters" aria-labelledby="filters-title">
+          <h2 class="filters__title" id="filters-title">Фильтры</h2>
+          <form action="#" method="get">
+            <fieldset class="filters__group">
+              <legend class="filters__legend">Категория</legend>
+              <label class="filters__option"><input type="checkbox" name="category" value="laptops"> Ноутбуки</label>
+              <label class="filters__option"><input type="checkbox" name="category" value="phones"> Смартфоны</label>
+              <label class="filters__option"><input type="checkbox" name="category" value="tablets"> Планшеты</label>
+              <label class="filters__option"><input type="checkbox" name="category" value="tv"> Телевизоры</label>
+              <label class="filters__option"><input type="checkbox" name="category" value="accessories"> Аксессуары</label>
+            </fieldset>
+            <fieldset class="filters__group">
+              <legend class="filters__legend">Цена</legend>
+              <label class="filters__option">
+                <select class="order-form__input" name="price" id="filter-price">
+                  <option value="">Любая</option>
+                  <option value="10">до 10 000 ₽</option>
+                  <option value="50">до 50 000 ₽</option>
+                  <option value="100">до 100 000 ₽</option>
+                </select>
+              </label>
+            </fieldset>
+            <button class="button button--block" type="submit">Применить</button>
+          </form>
+        </aside>
+
+        <section aria-labelledby="products-title">
+          <h2 class="page-section__title" id="products-title" style="text-align:left">Все товары</h2>
+          <div class="catalog-toolbar">
+            <p class="catalog-toolbar__count">Найдено товаров: 6</p>
+            <label>Сортировка:
+              <select class="order-form__input" name="sort" style="width:auto">
+                <option>По популярности</option>
+                <option>Сначала дешёвые</option>
+                <option>Сначала дорогие</option>
+              </select>
+            </label>
+          </div>
+          <ul class="product-grid">
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--hit">Хит</span>
+          <img class="product-card__image" src="images/laptop.svg" alt="Ноутбук Nexus Pro 15" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Ноутбуки</p>
+            <h2 class="product-card__title">Ноутбук Nexus Pro 15</h2>
+            <p class="product-card__description">15,6″ IPS, 16 ГБ ОЗУ, SSD 512 ГБ. Для работы и учёбы.</p>
+            <p class="product-card__price">79 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--new">Новинка</span>
+          <img class="product-card__image" src="images/phone.svg" alt="Смартфон Aura X12" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Смартфоны</p>
+            <h2 class="product-card__title">Смартфон Aura X12</h2>
+            <p class="product-card__description">Экран AMOLED 6,5″, камера 108 Мп, аккумулятор 5000 мА·ч.</p>
+            <p class="product-card__price">49 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card product-card--discount">
+          <span class="product-card__badge product-card__badge--sale">Скидка</span>
+          <img class="product-card__image" src="images/headphones.svg" alt="Наушники SoundMax ANC" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Аксессуары</p>
+            <h2 class="product-card__title">Наушники SoundMax ANC</h2>
+            <p class="product-card__description">Беспроводные, активное шумоподавление, до 40 часов работы.</p>
+            <p class="product-card__price">9 990 ₽ <s class="product-card__old-price">12 990 ₽</s></p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card">
+          <img class="product-card__image" src="images/watch.svg" alt="Смарт-часы Pulse Watch 5" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Аксессуары</p>
+            <h2 class="product-card__title">Смарт-часы Pulse Watch 5</h2>
+            <p class="product-card__description">Пульс, сон, GPS, защита от воды 5 ATM.</p>
+            <p class="product-card__price">9 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--new">Новинка</span>
+          <img class="product-card__image" src="images/tablet.svg" alt="Планшет Tab Air 11" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Планшеты</p>
+            <h2 class="product-card__title">Планшет Tab Air 11</h2>
+            <p class="product-card__description">Экран 11″ 120 Гц, 8 ГБ ОЗУ, поддержка стилуса.</p>
+            <p class="product-card__price">34 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--hit">Хит</span>
+          <img class="product-card__image" src="images/tv.svg" alt="Телевизор VisionOLED 55" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Телевизоры</p>
+            <h2 class="product-card__title">Телевизор VisionOLED 55</h2>
+            <p class="product-card__description">OLED 55″, 4K, 120 Гц, Smart TV и голосовое управление.</p>
+            <p class="product-card__price">89 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <section>
+          <h2 class="site-footer__title">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №1).</p>
+        </section>
+        <nav aria-label="Разделы сайта">
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+            <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="site-footer__title">Связь</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a class="site-footer__link" href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </section>
+      </div>
+      <p class="site-footer__copy">© 2026 ЭлектроМир. Учебный проект, цены и товары вымышлены.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑ Наверх</a>
+
+  <dialog class="modal" id="quick-order-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">Заказать обратный звонок</h2>
+      <form class="order-form" action="#" method="dialog">
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-name">Имя <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="text" id="modal-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-phone">Телефон <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="modal-agree" name="agree" required>
+          <label class="order-form__label" for="modal-agree">Согласен на обработку персональных данных</label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Перезвоните мне</button>
+          <button class="button button--outline" type="button" data-modal-close>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

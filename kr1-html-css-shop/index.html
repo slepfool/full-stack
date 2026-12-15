@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ЭлектроМир — интернет-магазин электроники</title>
+  <meta name="description" content="ЭлектроМир: ноутбуки, смартфоны, планшеты и аксессуары. Гарантия, доставка, рассрочка.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Электро<span>Мир</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Электроника для работы, учёбы и отдыха</h1>
+          <p class="hero__text">Ноутбуки, смартфоны, планшеты и аксессуары от проверенных брендов. Гарантия 2 года и быстрая доставка.</p>
+          <div class="button-group">
+            <a class="button button--accent" href="catalog.html">Перейти в каталог</a>
+            <a class="button button--outline" href="order.html">Оставить заявку</a>
+          </div>
+        </div>
+        <img class="hero__image" src="images/hero.svg" alt="Ноутбук и смартфон" width="800" height="400">
+      </div>
+    </section>
+
+    <section class="page-section" id="advantages" aria-labelledby="advantages-title">
+      <div class="container">
+        <h2 class="page-section__title" id="advantages-title">Наши преимущества</h2>
+        <ul class="advantages">
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🚚</span><h3 class="advantages__title">Быстрая доставка</h3><p class="advantages__text">Привезём по городу за 1–2 дня.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🛡️</span><h3 class="advantages__title">Гарантия 2 года</h3><p class="advantages__text">Официальная гарантия производителя.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">💳</span><h3 class="advantages__title">Рассрочка 0%</h3><p class="advantages__text">До 12 месяцев без переплат.</p></li>
+          <li class="advantages__item"><span class="advantages__icon" aria-hidden="true">🔄</span><h3 class="advantages__title">Возврат 14 дней</h3><p class="advantages__text">Не подошёл товар — вернём деньги.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page-section page-section--soft" aria-labelledby="categories-title">
+      <div class="container">
+        <h2 class="page-section__title" id="categories-title">Категории</h2>
+        <ul class="category-list">
+          <li><a class="category-list__link" href="catalog.html">💻 Ноутбуки</a></li>
+          <li><a class="category-list__link" href="catalog.html">📱 Смартфоны и планшеты</a></li>
+          <li><a class="category-list__link" href="catalog.html">🎧 Аксессуары</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="page-section" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <h2 class="page-section__title" id="popular-title">Популярные товары</h2>
+        <ul class="product-grid">
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--hit">Хит</span>
+          <img class="product-card__image" src="images/laptop.svg" alt="Ноутбук Nexus Pro 15" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Ноутбуки</p>
+            <h3 class="product-card__title">Ноутбук Nexus Pro 15</h3>
+            <p class="product-card__description">15,6″ IPS, 16 ГБ ОЗУ, SSD 512 ГБ. Для работы и учёбы.</p>
+            <p class="product-card__price">79 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card">
+          <span class="product-card__badge product-card__badge--new">Новинка</span>
+          <img class="product-card__image" src="images/phone.svg" alt="Смартфон Aura X12" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Смартфоны</p>
+            <h3 class="product-card__title">Смартфон Aura X12</h3>
+            <p class="product-card__description">Экран AMOLED 6,5″, камера 108 Мп, аккумулятор 5000 мА·ч.</p>
+            <p class="product-card__price">49 990 ₽</p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        <li>
+        <article class="product-card product-card--discount">
+          <span class="product-card__badge product-card__badge--sale">Скидка</span>
+          <img class="product-card__image" src="images/headphones.svg" alt="Наушники SoundMax ANC" width="400" height="240" loading="lazy">
+          <div class="product-card__body">
+            <p class="product-card__category">Аксессуары</p>
+            <h3 class="product-card__title">Наушники SoundMax ANC</h3>
+            <p class="product-card__description">Беспроводные, активное шумоподавление, до 40 часов работы.</p>
+            <p class="product-card__price">9 990 ₽ <s class="product-card__old-price">12 990 ₽</s></p>
+            <a class="button button--small product-card__button" href="product.html">Подробнее</a>
+          </div>
+        </article>
+        </li>
+        </ul>
+        <p style="text-align:center;margin-top:24px"><a class="button button--outline" href="catalog.html">Смотреть весь каталог</a></p>
+      </div>
+    </section>
+
+    <section class="page-section page-section--soft" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 class="page-section__title" id="faq-title">Частые вопросы</h2>
+        <div class="faq">
+          <details class="faq__item"><summary class="faq__question">Как оформить заказ?</summary><p class="faq__answer">Выберите товар в каталоге и заполните форму на странице «Заявка». Менеджер свяжется с вами в течение часа.</p></details>
+          <details class="faq__item"><summary class="faq__question">Сколько стоит доставка?</summary><p class="faq__answer">Доставка по городу бесплатна при заказе от 5 000 ₽, иначе — 300 ₽.</p></details>
+          <details class="faq__item"><summary class="faq__question">Можно ли вернуть товар?</summary><p class="faq__answer">Да, в течение 14 дней, если сохранены упаковка и товарный вид.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <h2 class="page-section__title" id="contacts-title">Контакты</h2>
+        <div class="contact-block">
+          <article class="contact-block__item"><h3 class="contact-block__title">Адрес</h3><p class="contact-block__text">г. Москва, ул. Примерная, д. 1</p></article>
+          <article class="contact-block__item"><h3 class="contact-block__title">Телефон</h3><p class="contact-block__text"><a href="tel:+78005550123">8 (800) 555-01-23</a></p></article>
+          <article class="contact-block__item"><h3 class="contact-block__title">Быстрая связь</h3><p class="contact-block__text"><button class="button button--small" type="button" data-modal-open>Заказать звонок</button></p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <section>
+          <h2 class="site-footer__title">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №1).</p>
+        </section>
+        <nav aria-label="Разделы сайта">
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+            <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="site-footer__title">Связь</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a class="site-footer__link" href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </section>
+      </div>
+      <p class="site-footer__copy">© 2026 ЭлектроМир. Учебный проект, цены и товары вымышлены.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑ Наверх</a>
+
+  <dialog class="modal" id="quick-order-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">Заказать обратный звонок</h2>
+      <form class="order-form" action="#" method="dialog">
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-name">Имя <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="text" id="modal-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-phone">Телефон <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="modal-agree" name="agree" required>
+          <label class="order-form__label" for="modal-agree">Согласен на обработку персональных данных</label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Перезвоните мне</button>
+          <button class="button button--outline" type="button" data-modal-close>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
