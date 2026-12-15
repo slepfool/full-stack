@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ноутбук Nexus Pro 15 — ЭлектроМир (Bootstrap)</title>
+  <!-- Bootstrap подключён локально (папка vendor/bootstrap/), затем — собственные стили -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Электро<span class="navbar-brand__accent">Мир</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link active" href="product.html" aria-current="page">Товар</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Категории</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="catalog.html">Ноутбуки</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Смартфоны и планшеты</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Телевизоры</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="catalog.html">Аксессуары</a></li>
+              </ul>
+            </li>
+          </ul>
+          <button type="button" class="btn btn-accent" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container pt-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item"><a href="catalog.html">Каталог</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Ноутбук Nexus Pro 15</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container pb-3">
+      <article class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-6">
+          <div class="product-gallery position-relative">
+            <span class="badge text-bg-warning position-absolute top-0 start-0 m-3 fs-6">Хит</span>
+            <img src="images/laptop.svg" class="img-fluid w-100" alt="Ноутбук Nexus Pro 15" width="400" height="240">
+          </div>
+        </div>
+        <div class="col-12 col-lg-6">
+          <p class="text-body-secondary text-uppercase small mb-1">Ноутбуки</p>
+          <h1 class="h2">Ноутбук Nexus Pro 15</h1>
+          <p>
+            <span class="badge text-bg-success">В наличии</span>
+            <span class="badge text-bg-info">Рейтинг 4,8 ★</span>
+            <span class="badge text-bg-secondary">Гарантия 24 мес.</span>
+          </p>
+          <p class="product-price">79 990 ₽</p>
+          <p>Тонкий и лёгкий ноутбук с ярким IPS-экраном 15,6″ и быстрым SSD. Подойдёт и для учёбы, и для работы с графикой и кодом.</p>
+          <div class="alert alert-success" role="alert">Бесплатная доставка по городу при заказе от 5 000 ₽.</div>
+          <div class="d-flex flex-wrap gap-2">
+            <a class="btn btn-accent btn-lg" href="order.html">Оставить заявку</a>
+            <button type="button" class="btn btn-outline-primary btn-lg" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+          </div>
+        </div>
+      </article>
+
+      <section class="mt-5" aria-label="Информация о товаре">
+        <ul class="nav nav-tabs" id="productTabs" role="tablist">
+          <li class="nav-item" role="presentation"><button class="nav-link active" id="tab-desc" data-bs-toggle="tab" data-bs-target="#pane-desc" type="button" role="tab" aria-controls="pane-desc" aria-selected="true">Описание</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-spec" data-bs-toggle="tab" data-bs-target="#pane-spec" type="button" role="tab" aria-controls="pane-spec" aria-selected="false">Характеристики</button></li>
+          <li class="nav-item" role="presentation"><button class="nav-link" id="tab-rev" data-bs-toggle="tab" data-bs-target="#pane-rev" type="button" role="tab" aria-controls="pane-rev" aria-selected="false">Отзывы</button></li>
+        </ul>
+        <div class="tab-content border border-top-0 rounded-bottom p-3 p-md-4">
+          <div class="tab-pane fade show active" id="pane-desc" role="tabpanel" aria-labelledby="tab-desc" tabindex="0">
+            <ul class="mb-0">
+              <li>Процессор 8 ядер, до 4,6 ГГц</li>
+              <li>16 ГБ ОЗУ, SSD 512 ГБ</li>
+              <li>Работа до 12 часов без зарядки</li>
+              <li>Подсветка клавиатуры и металлический корпус</li>
+            </ul>
+          </div>
+          <div class="tab-pane fade" id="pane-spec" role="tabpanel" aria-labelledby="tab-spec" tabindex="0">
+            <div class="table-responsive">
+              <table class="table table-striped table-hover mb-0">
+                <caption class="visually-hidden">Технические характеристики Nexus Pro 15</caption>
+                <thead class="table-primary"><tr><th scope="col">Параметр</th><th scope="col">Значение</th></tr></thead>
+                <tbody>
+<tr><th scope="row" class="w-50">Экран</th><td>15,6″ IPS, 1920×1080, 144 Гц</td></tr>
+<tr><th scope="row" class="w-50">Процессор</th><td>8 ядер, до 4,6 ГГц</td></tr>
+<tr><th scope="row" class="w-50">Оперативная память</th><td>16 ГБ DDR5</td></tr>
+<tr><th scope="row" class="w-50">Накопитель</th><td>SSD 512 ГБ NVMe</td></tr>
+<tr><th scope="row" class="w-50">Вес</th><td>1,7 кг</td></tr>
+<tr><th scope="row" class="w-50">Гарантия</th><td>24 месяца</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="pane-rev" role="tabpanel" aria-labelledby="tab-rev" tabindex="0">
+            <div class="row g-3">
+              <div class="col-12 col-md-6"><blockquote class="card card-body mb-0"><p class="text-warning mb-1" aria-label="Оценка 5 из 5">★★★★★</p><p>Быстрый, тихий, экран отличный. Для программирования идеально.</p><footer class="blockquote-footer mb-0">Алексей, студент</footer></blockquote></div>
+              <div class="col-12 col-md-6"><blockquote class="card card-body mb-0"><p class="text-warning mb-1" aria-label="Оценка 4 из 5">★★★★☆</p><p>Хорошая сборка и батарея. Хотелось бы чуть меньший вес.</p><footer class="blockquote-footer mb-0">Мария, дизайнер</footer></blockquote></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5" aria-labelledby="simTitle">
+        <h2 class="section-title" id="simTitle">Похожие товары</h2>
+        <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-success position-absolute top-0 start-0 m-2 product-card__badge">Новинка</span>
+          <img src="images/phone.svg" class="card-img-top product-card__img" alt="Смартфон Aura X12" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Смартфоны</p>
+            <h3 class="card-title h5">Смартфон Aura X12</h3>
+            <p class="card-text flex-grow-1">AMOLED 6,5″, камера 108 Мп, батарея 5000 мА·ч.</p>
+            <p class="fs-5 fw-bold mb-3">49 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-success position-absolute top-0 start-0 m-2 product-card__badge">Новинка</span>
+          <img src="images/tablet.svg" class="card-img-top product-card__img" alt="Планшет Tab Air 11" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Планшеты</p>
+            <h3 class="card-title h5">Планшет Tab Air 11</h3>
+            <p class="card-text flex-grow-1">Экран 11″ 120 Гц, 8 ГБ ОЗУ, поддержка стилуса.</p>
+            <p class="fs-5 fw-bold mb-3">34 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-warning position-absolute top-0 start-0 m-2 product-card__badge">Хит</span>
+          <img src="images/tv.svg" class="card-img-top product-card__img" alt="Телевизор VisionOLED 55" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Телевизоры</p>
+            <h3 class="card-title h5">Телевизор VisionOLED 55</h3>
+            <p class="card-text flex-grow-1">OLED 55″, 4K, 120 Гц, Smart TV.</p>
+            <p class="fs-5 fw-bold mb-3">89 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer mt-5 py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-5">
+          <h2 class="h5 text-white">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №2, Bootstrap).</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h6 text-white">Разделы</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html">Заявка</a></li>
+            <li><a href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-4">
+          <h2 class="h6 text-white">Связь</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <p class="small mb-0">© 2026 ЭлектроМир. Товары, цены и контакты вымышлены.</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно: обратный звонок -->
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form class="needs-validation" novalidate>
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="callbackModalLabel">Заказать обратный звонок</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="cbName" class="form-label">Имя <span class="required-mark">*</span></label>
+              <input type="text" class="form-control" id="cbName" name="name" autocomplete="name" required>
+              <div class="invalid-feedback">Введите имя.</div>
+            </div>
+            <div class="mb-3">
+              <label for="cbPhone" class="form-label">Телефон <span class="required-mark">*</span></label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">+7</span>
+                <input type="tel" class="form-control" id="cbPhone" name="phone" autocomplete="tel-national" placeholder="900 000-00-00" pattern="[0-9 \-]{10,15}" required>
+                <div class="invalid-feedback">Введите номер: 10 цифр.</div>
+              </div>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="cbAgree" name="agree" required>
+              <label class="form-check-label" for="cbAgree">Согласен на обработку персональных данных</label>
+              <div class="invalid-feedback">Нужно согласие.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-primary">Перезвоните мне</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast: сообщение об успехе -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Готово! Заявка подготовлена (в учебном проекте данные не отправляются).</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

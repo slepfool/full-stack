@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — ЭлектроМир (Bootstrap)</title>
+  <!-- Bootstrap подключён локально (папка vendor/bootstrap/), затем — собственные стили -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Электро<span class="navbar-brand__accent">Мир</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link active" href="catalog.html" aria-current="page">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Товар</a></li>
+          <li class="nav-item"><a class="nav-link" href="order.html">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Категории</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="catalog.html">Ноутбуки</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Смартфоны и планшеты</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Телевизоры</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="catalog.html">Аксессуары</a></li>
+              </ul>
+            </li>
+          </ul>
+          <button type="button" class="btn btn-accent" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container pt-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Каталог</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container pb-3">
+      <h1 class="mb-2">Каталог электроники</h1>
+      <div class="alert alert-secondary" role="alert">Фильтры и сортировка в этой версии — только оформление. Работать они начнут в КР №4.</div>
+
+      <form class="row g-3 mb-4" role="search" action="#" method="get">
+        <div class="col-12 col-md-6 col-lg-5">
+          <label for="search" class="form-label">Поиск</label>
+          <div class="input-group">
+            <span class="input-group-text" id="search-addon">🔍</span>
+            <input type="search" class="form-control" id="search" name="q" placeholder="Название товара" aria-describedby="search-addon">
+          </div>
+        </div>
+        <div class="col-6 col-md-3 col-lg-3">
+          <label for="category" class="form-label">Категория</label>
+          <select class="form-select" id="category" name="category">
+            <option value="">Все категории</option>
+            <option>Ноутбуки</option><option>Смартфоны</option><option>Планшеты</option><option>Телевизоры</option><option>Аксессуары</option>
+          </select>
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <label for="sort" class="form-label">Сортировка</label>
+          <select class="form-select" id="sort" name="sort">
+            <option>По популярности</option><option>Сначала дешёвые</option><option>Сначала дорогие</option>
+          </select>
+        </div>
+        <div class="col-12 col-lg-2 d-flex align-items-end">
+          <button type="submit" class="btn btn-primary w-100">Применить</button>
+        </div>
+      </form>
+
+      <div class="form-check form-switch mb-3">
+        <input class="form-check-input" type="checkbox" role="switch" id="onlyStock" checked>
+        <label class="form-check-label" for="onlyStock">Только в наличии</label>
+      </div>
+
+      <div class="row g-4">
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-warning position-absolute top-0 start-0 m-2 product-card__badge">Хит</span>
+          <img src="images/laptop.svg" class="card-img-top product-card__img" alt="Ноутбук Nexus Pro 15" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Ноутбуки</p>
+            <h3 class="card-title h5">Ноутбук Nexus Pro 15</h3>
+            <p class="card-text flex-grow-1">15,6″ IPS, 16 ГБ ОЗУ, SSD 512 ГБ.</p>
+            <p class="fs-5 fw-bold mb-3">79 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-success position-absolute top-0 start-0 m-2 product-card__badge">Новинка</span>
+          <img src="images/phone.svg" class="card-img-top product-card__img" alt="Смартфон Aura X12" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Смартфоны</p>
+            <h3 class="card-title h5">Смартфон Aura X12</h3>
+            <p class="card-text flex-grow-1">AMOLED 6,5″, камера 108 Мп, батарея 5000 мА·ч.</p>
+            <p class="fs-5 fw-bold mb-3">49 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card product-card--sale">
+        <span class="badge text-bg-danger position-absolute top-0 start-0 m-2 product-card__badge">Скидка</span>
+          <img src="images/headphones.svg" class="card-img-top product-card__img" alt="Наушники SoundMax ANC" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Аксессуары</p>
+            <h3 class="card-title h5">Наушники SoundMax ANC</h3>
+            <p class="card-text flex-grow-1">Активное шумоподавление, до 40 часов работы.</p>
+            <p class="fs-5 fw-bold mb-3">9 990 ₽ <span class="product-card__old-price">12 990 ₽</span></p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+          <img src="images/watch.svg" class="card-img-top product-card__img" alt="Смарт-часы Pulse Watch 5" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Аксессуары</p>
+            <h3 class="card-title h5">Смарт-часы Pulse Watch 5</h3>
+            <p class="card-text flex-grow-1">Пульс, сон, GPS, защита от воды 5 ATM.</p>
+            <p class="fs-5 fw-bold mb-3">9 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-success position-absolute top-0 start-0 m-2 product-card__badge">Новинка</span>
+          <img src="images/tablet.svg" class="card-img-top product-card__img" alt="Планшет Tab Air 11" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Планшеты</p>
+            <h3 class="card-title h5">Планшет Tab Air 11</h3>
+            <p class="card-text flex-grow-1">Экран 11″ 120 Гц, 8 ГБ ОЗУ, поддержка стилуса.</p>
+            <p class="fs-5 fw-bold mb-3">34 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-4">
+        <article class="card h-100 position-relative product-card">
+        <span class="badge text-bg-warning position-absolute top-0 start-0 m-2 product-card__badge">Хит</span>
+          <img src="images/tv.svg" class="card-img-top product-card__img" alt="Телевизор VisionOLED 55" width="400" height="240" loading="lazy">
+          <div class="card-body d-flex flex-column">
+            <p class="text-body-secondary text-uppercase small mb-1">Телевизоры</p>
+            <h3 class="card-title h5">Телевизор VisionOLED 55</h3>
+            <p class="card-text flex-grow-1">OLED 55″, 4K, 120 Гц, Smart TV.</p>
+            <p class="fs-5 fw-bold mb-3">89 990 ₽</p>
+            <div class="d-flex gap-2">
+              <a href="product.html" class="btn btn-primary btn-sm">Подробнее</a>
+              <a href="order.html" class="btn btn-outline-primary btn-sm">Купить</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      </div>
+
+      <nav class="mt-5" aria-label="Страницы каталога">
+        <ul class="pagination justify-content-center">
+          <li class="page-item disabled"><span class="page-link">Назад</span></li>
+          <li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+          <li class="page-item"><a class="page-link" href="catalog.html">2</a></li>
+          <li class="page-item"><a class="page-link" href="catalog.html">3</a></li>
+          <li class="page-item"><a class="page-link" href="catalog.html">Вперёд</a></li>
+        </ul>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer mt-5 py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-5">
+          <h2 class="h5 text-white">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №2, Bootstrap).</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h6 text-white">Разделы</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html">Заявка</a></li>
+            <li><a href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-4">
+          <h2 class="h6 text-white">Связь</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <p class="small mb-0">© 2026 ЭлектроМир. Товары, цены и контакты вымышлены.</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно: обратный звонок -->
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form class="needs-validation" novalidate>
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="callbackModalLabel">Заказать обратный звонок</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="cbName" class="form-label">Имя <span class="required-mark">*</span></label>
+              <input type="text" class="form-control" id="cbName" name="name" autocomplete="name" required>
+              <div class="invalid-feedback">Введите имя.</div>
+            </div>
+            <div class="mb-3">
+              <label for="cbPhone" class="form-label">Телефон <span class="required-mark">*</span></label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">+7</span>
+                <input type="tel" class="form-control" id="cbPhone" name="phone" autocomplete="tel-national" placeholder="900 000-00-00" pattern="[0-9 \-]{10,15}" required>
+                <div class="invalid-feedback">Введите номер: 10 цифр.</div>
+              </div>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="cbAgree" name="agree" required>
+              <label class="form-check-label" for="cbAgree">Согласен на обработку персональных данных</label>
+              <div class="invalid-feedback">Нужно согласие.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-primary">Перезвоните мне</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast: сообщение об успехе -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Готово! Заявка подготовлена (в учебном проекте данные не отправляются).</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

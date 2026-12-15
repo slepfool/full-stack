@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявка — ЭлектроМир (Bootstrap)</title>
+  <!-- Bootstrap подключён локально (папка vendor/bootstrap/), затем — собственные стили -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" aria-label="Основная навигация">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Электро<span class="navbar-brand__accent">Мир</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalog.html">Каталог</a></li>
+          <li class="nav-item"><a class="nav-link" href="product.html">Товар</a></li>
+          <li class="nav-item"><a class="nav-link active" href="order.html" aria-current="page">Заявка</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacts.html">Контакты</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Категории</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="catalog.html">Ноутбуки</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Смартфоны и планшеты</a></li>
+                <li><a class="dropdown-item" href="catalog.html">Телевизоры</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="catalog.html">Аксессуары</a></li>
+              </ul>
+            </li>
+          </ul>
+          <button type="button" class="btn btn-accent" data-bs-toggle="modal" data-bs-target="#callbackModal">Заказать звонок</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="container pt-3">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Заявка</li>
+        </ol>
+      </nav>
+    </div>
+
+    <div class="container pb-3">
+      <h1 class="mb-2">Оформление заявки</h1>
+      <p class="text-body-secondary">Заполните форму — менеджер свяжется с вами в течение часа. Поля со звёздочкой обязательны.</p>
+      <div class="row g-4 g-lg-5">
+        <div class="col-12 col-lg-8">
+          <form class="row g-3 needs-validation" novalidate>
+            <div class="col-12 col-md-6">
+              <label for="oName" class="form-label">Имя <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="text" class="form-control" id="oName" name="oName" autocomplete="name" required>
+              <div class="invalid-feedback">Введите имя.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="oEmail" class="form-label">E-mail <span class="required-mark" aria-hidden="true">*</span></label>
+              <input type="email" class="form-control" id="oEmail" name="oEmail" autocomplete="email" placeholder="name@example.com" required>
+              <div class="invalid-feedback">Введите корректный e-mail.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="oPhone" class="form-label">Телефон <span class="required-mark" aria-hidden="true">*</span></label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">+7</span>
+                <input type="tel" class="form-control" id="oPhone" name="phone" autocomplete="tel-national" placeholder="900 000-00-00" pattern="[0-9 \-]{10,15}" required>
+                <div class="invalid-feedback">Введите 10 цифр номера.</div>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label for="oProduct" class="form-label">Товар <span class="required-mark" aria-hidden="true">*</span></label>
+              <select class="form-select" id="oProduct" name="product" required>
+                <option value="" selected disabled>— Выберите товар —</option>
+                <option>Ноутбук Nexus Pro 15</option><option>Смартфон Aura X12</option><option>Наушники SoundMax ANC</option>
+                <option>Смарт-часы Pulse Watch 5</option><option>Планшет Tab Air 11</option><option>Телевизор VisionOLED 55</option>
+              </select>
+              <div class="invalid-feedback">Выберите товар.</div>
+            </div>
+            <div class="col-12">
+              <label for="oComment" class="form-label">Комментарий</label>
+              <textarea class="form-control" id="oComment" name="comment" rows="4"></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="oAgree" name="agree" required>
+                <label class="form-check-label" for="oAgree">Согласен на обработку персональных данных <span class="required-mark" aria-hidden="true">*</span></label>
+                <div class="invalid-feedback">Необходимо согласие на обработку данных.</div>
+              </div>
+            </div>
+            <div class="col-12 d-flex flex-wrap gap-2">
+              <button type="submit" class="btn btn-primary">Отправить заявку</button>
+              <button type="reset" class="btn btn-outline-secondary">Очистить</button>
+            </div>
+          </form>
+          <div class="alert alert-success mt-3 d-none" role="status" data-success-alert>Заявка успешно подготовлена. Менеджер свяжется с вами в ближайшее время.</div>
+        </div>
+        <aside class="col-12 col-lg-4" aria-label="Что дальше">
+          <div class="card sticky-aside">
+            <div class="card-body">
+              <h2 class="h5">Что будет дальше?</h2>
+              <ol class="mb-3 ps-3"><li>Мы получим вашу заявку.</li><li>Менеджер уточнит детали и наличие.</li><li>Согласуем доставку и оплату.</li></ol>
+              <div class="alert alert-warning mb-0 small" role="alert">В учебном проекте форма статическая: данные никуда не отправляются.</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer mt-5 py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-5">
+          <h2 class="h5 text-white">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №2, Bootstrap).</p>
+        </div>
+        <div class="col-6 col-md-3 col-lg-3">
+          <h2 class="h6 text-white">Разделы</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="order.html">Заявка</a></li>
+            <li><a href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-3 col-lg-4">
+          <h2 class="h6 text-white">Связь</h2>
+          <ul class="list-unstyled mb-0">
+            <li><a href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <p class="small mb-0">© 2026 ЭлектроМир. Товары, цены и контакты вымышлены.</p>
+    </div>
+  </footer>
+
+  <!-- Модальное окно: обратный звонок -->
+  <div class="modal fade" id="callbackModal" tabindex="-1" aria-labelledby="callbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <form class="needs-validation" novalidate>
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="callbackModalLabel">Заказать обратный звонок</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+          </div>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="cbName" class="form-label">Имя <span class="required-mark">*</span></label>
+              <input type="text" class="form-control" id="cbName" name="name" autocomplete="name" required>
+              <div class="invalid-feedback">Введите имя.</div>
+            </div>
+            <div class="mb-3">
+              <label for="cbPhone" class="form-label">Телефон <span class="required-mark">*</span></label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">+7</span>
+                <input type="tel" class="form-control" id="cbPhone" name="phone" autocomplete="tel-national" placeholder="900 000-00-00" pattern="[0-9 \-]{10,15}" required>
+                <div class="invalid-feedback">Введите номер: 10 цифр.</div>
+              </div>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="cbAgree" name="agree" required>
+              <label class="form-check-label" for="cbAgree">Согласен на обработку персональных данных</label>
+              <div class="invalid-feedback">Нужно согласие.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Отмена</button>
+            <button type="submit" class="btn btn-primary">Перезвоните мне</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast: сообщение об успехе -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="successToast" class="toast align-items-center text-bg-success border-0" role="status" aria-live="polite" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body">Готово! Заявка подготовлена (в учебном проекте данные не отправляются).</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Закрыть"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
