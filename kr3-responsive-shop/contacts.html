@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — ЭлектроМир</title>
+  <meta name="description" content="Контакты магазина электроники ЭлектроМир: адрес, телефон, e-mail и форма обратной связи.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-header__logo" href="index.html">Электро<span>Мир</span></a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumbs container" aria-label="Хлебные крошки">
+      <ol class="breadcrumbs__list">
+        <li class="breadcrumbs__item"><a href="index.html">Главная</a></li>
+        <li class="breadcrumbs__item" aria-current="page">Контакты</li>
+      </ol>
+    </nav>
+
+    <div class="container">
+      <h1 class="page-title">Контакты</h1>
+      <p class="page-lead">Свяжитесь с нами удобным способом или напишите через форму.</p>
+
+      <section class="contact-block" aria-label="Способы связи" style="margin-bottom:48px">
+        <article class="contact-block__item"><h2 class="contact-block__title">Магазин</h2><p class="contact-block__text">г. Москва, ул. Примерная, д. 1<br>Ежедневно 9:00–21:00</p></article>
+        <article class="contact-block__item"><h2 class="contact-block__title">Телефон</h2><p class="contact-block__text"><a href="tel:+78005550123">8 (800) 555-01-23</a><br>Звонок бесплатный</p></article>
+        <article class="contact-block__item"><h2 class="contact-block__title">E-mail</h2><p class="contact-block__text"><a href="mailto:info@electromir.example">info@electromir.example</a><br>Ответим в течение дня</p></article>
+      </section>
+
+      <div class="order-layout">
+        <section aria-labelledby="feedback-title">
+          <h2 id="feedback-title" class="page-section__title" style="text-align:left;font-size:1.3rem">Обратная связь</h2>
+      <form class="order-form" action="#" method="post">
+        <div class="order-form__field">
+          <label class="order-form__label" for="fb-name">Имя <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="text" id="fb-name" name="fb-name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="fb-email">E-mail <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="email" id="fb-email" name="fb-email" autocomplete="email" placeholder="name@example.com" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="fb-phone">Телефон <span class="order-form__required" aria-hidden="true">*</span></label>
+          <input class="order-form__input" type="tel" id="fb-phone" name="fb-phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" aria-describedby="fb-phone-hint" required>
+          <small class="order-form__hint" id="fb-phone-hint">Формат: +7 (900) 000-00-00</small>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="topic">Тема обращения <span class="order-form__required" aria-hidden="true">*</span></label>
+          <select class="order-form__input" id="topic" name="topic" required>
+            <option value="">— Выберите тему —</option>
+            <option value="consult">Консультация по товару</option>
+            <option value="warranty">Гарантия и возврат</option>
+            <option value="delivery">Доставка</option>
+            <option value="other">Другое</option>
+          </select>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="fb-comment">Сообщение</label>
+          <textarea class="order-form__input order-form__textarea" id="fb-comment" name="fb-comment" rows="4"></textarea>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="fb-agree" name="fb-agree" required>
+          <label class="order-form__label" for="fb-agree">Согласен на обработку персональных данных <span class="order-form__required" aria-hidden="true">*</span></label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Отправить сообщение</button>
+          <button class="button button--outline" type="reset">Очистить</button>
+        </div>
+      </form>
+        </section>
+        <aside class="order-aside" aria-labelledby="hours-title">
+          <h2 class="order-aside__title" id="hours-title">Пункты выдачи</h2>
+          <div class="table-scroll" role="region" aria-label="Прокручиваемая таблица графика работы" tabindex="0">
+          <table class="spec-table">
+            <caption class="spec-table__caption">График работы</caption>
+            <thead class="spec-table__head"><tr><th class="spec-table__th" scope="col">День</th><th class="spec-table__th" scope="col">Часы</th></tr></thead>
+            <tbody>
+              <tr class="spec-table__row"><th class="spec-table__th spec-table__th--row" scope="row">Пн–Пт</th><td class="spec-table__td">9:00–21:00</td></tr>
+              <tr class="spec-table__row"><th class="spec-table__th spec-table__th--row" scope="row">Сб–Вс</th><td class="spec-table__td">10:00–20:00</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <section>
+          <h2 class="site-footer__title">ЭлектроМир</h2>
+          <p>Магазин электроники: ноутбуки, смартфоны, планшеты, телевизоры и аксессуары. Учебный проект (КР №3).</p>
+        </section>
+        <nav aria-label="Разделы сайта">
+          <h2 class="site-footer__title">Разделы</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html#advantages">Преимущества</a></li>
+            <li><a class="site-footer__link" href="index.html#popular">Популярные товары</a></li>
+            <li><a class="site-footer__link" href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a class="site-footer__link" href="index.html#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <section>
+          <h2 class="site-footer__title">Связь</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="tel:+78005550123">8 (800) 555-01-23</a></li>
+            <li><a class="site-footer__link" href="mailto:info@electromir.example">info@electromir.example</a></li>
+            <li>Ежедневно 9:00–21:00</li>
+          </ul>
+        </section>
+      </div>
+      <p class="site-footer__copy">© 2026 ЭлектроМир. Учебный проект, цены и товары вымышлены.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Наверх">↑ Наверх</a>
+
+  <dialog class="modal" id="quick-order-modal" aria-labelledby="modal-title">
+    <div class="modal__inner">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">Заказать обратный звонок</h2>
+      <form class="order-form" action="#" method="dialog">
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-name">Имя <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="text" id="modal-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="order-form__field">
+          <label class="order-form__label" for="modal-phone">Телефон <span class="order-form__required">*</span></label>
+          <input class="order-form__input" type="tel" id="modal-phone" name="phone" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </div>
+        <div class="order-form__field order-form__field--checkbox">
+          <input class="order-form__checkbox" type="checkbox" id="modal-agree" name="agree" required>
+          <label class="order-form__label" for="modal-agree">Согласен на обработку персональных данных</label>
+        </div>
+        <div class="order-form__actions">
+          <button class="button" type="submit">Перезвоните мне</button>
+          <button class="button button--outline" type="button" data-modal-close>Отмена</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
